@@ -519,6 +519,12 @@ PAGE_PARTNER = {
       <h2>TKTX Tattoos</h2>
       <p>Shop für Betäubungscreme vor dem Tätowieren, in mehreren Stärken und Farbvarianten und mit Hologramm gegen Fälschungen. Bestellungen vor 14 Uhr werden am selben Tag verschickt.</p>
       <p><a href="https://tktxtattoos.de/" rel="noopener" target="_blank">TKTX</a></p>
+      <h2>tktxkaufen.de</h2>
+      <p>Webshop für TKTX-Betäubungscreme, die vor dem Tätowieren auf die Haut aufgetragen wird.</p>
+      <p><a href="https://tktxkaufen.de" rel="noopener" target="_blank">tktx kaufen</a></p>
+      <h2>tktxsalbe.de</h2>
+      <p>Webshop für TKTX-Betäubungscreme.</p>
+      <p><a href="https://tktxsalbe.de/" rel="noopener" target="_blank">tktx creme</a></p>
     </div>
   </div>
 </section>
