@@ -525,6 +525,12 @@ PAGE_PARTNER = {
       <h2>tktxsalbe.de</h2>
       <p>Webshop für TKTX-Betäubungscreme.</p>
       <p><a href="https://tktxsalbe.de/" rel="noopener" target="_blank">tktx creme</a></p>
+      <h2>tktxde.de</h2>
+      <p>Shop für TKTX-Betäubungscreme in verschiedenen Farbvarianten.</p>
+      <p><a href="https://tktxde.de/" rel="noopener" target="_blank">tktx</a></p>
+      <h2>tretinoincreme.de</h2>
+      <p>Informationen und Bezugsquellen rund um Tretinoin-Creme.</p>
+      <p><a href="https://tretinoincreme.de/" rel="noopener" target="_blank">Tretinoin Creme</a></p>
     </div>
   </div>
 </section>
